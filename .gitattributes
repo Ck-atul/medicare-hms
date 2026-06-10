@@ -1,0 +1,6 @@
+# Ignore CSS and HTML files from GitHub language statistics
+*.css linguist-vendored
+*.html linguist-vendored
+
+# Ensure Java is properly detected and counted
+*.java linguist-detectable
